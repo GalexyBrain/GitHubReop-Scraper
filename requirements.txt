@@ -1,0 +1,5 @@
+# Core HTTP + GitHub API calls
+requests>=2.31.0
+
+# Google Gemini (Google Gen AI SDK)
+google-genai>=0.3.0

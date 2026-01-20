@@ -1,0 +1,340 @@
+{
+  "version": 1,
+  "items": {
+    "Auto-Generate-LinkedIn-Post": {
+      "goal": "This n8n workflow automatically generates daily LinkedIn posts for a programming language challenge.",
+      "description": "The workflow integrates Google Gemini (PaLM) for generative AI content creation, leveraging Tavily web search for context enrichment. It manages post history and prevents duplication by retrieving and summarizing content from Google Sheets, then distributes new posts to Telegram.",
+      "tech_stack": [
+        "Google Gemini API",
+        "n8n",
+        "LangChain"
+      ]
+    },
+    "CD-Project": {
+      "goal": "This project implements a compiler design system.",
+      "description": "The system is primarily developed in C, utilizing Lex for lexical analysis and Yacc for parsing. This combination enables the construction of a compiler's front-end components.",
+      "tech_stack": [
+        "C",
+        "Lex",
+        "Yacc"
+      ]
+    },
+    "Chatbot-For-StoryTelling": {
+      "goal": "A Python storytelling chatbot that generates stories through a chat-style experience.",
+      "description": "This project provides an interactive chatbot interface for generating stories, with core logic implemented in Python. It supports an optional graphical user interface and integrates with the Google Gemini API for generative AI capabilities. The system leverages Flask for potential web serving, along with NumPy and Requests for data handling and external API calls.",
+      "tech_stack": [
+        "Python",
+        "Google Gemini API",
+        "Flask",
+        "NumPy",
+        "Requests"
+      ]
+    },
+    "CNN-For-Blood-Group-Detection-using-fingerprint": {
+      "goal": "A CNN-based project that predicts a person's blood group from a fingerprint image.",
+      "description": "This prototype project trains a Convolutional Neural Network (CNN) using TensorFlow/Keras to classify blood groups from fingerprint images. It includes Python scripts for image preprocessing with OpenCV, model training, evaluation, and visualization. A Flask-based backend server with an HTML frontend provides a web demonstration of the detection system.",
+      "tech_stack": [
+        "Python",
+        "HTML",
+        "TensorFlow",
+        "OpenCV",
+        "scikit-learn",
+        "Flask"
+      ]
+    },
+    "Code": {
+      "goal": "This repository serves as a personal collection of diverse code projects and experiments across multiple programming languages and domains.",
+      "description": "The collection encompasses projects developed in Java, Python, C, C++, and JavaScript, among others, with specific modules demonstrating machine learning applications using TensorFlow, scikit-learn, and OpenCV. It also includes web development components built with React and Next.js, alongside Solidity for blockchain-related experiments.",
+      "tech_stack": [
+        "Java",
+        "C",
+        "C++",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Jupyter Notebook",
+        "Python",
+        "R",
+        "Shell",
+        "Solidity",
+        "React",
+        "TensorFlow",
+        "scikit-learn",
+        "Flask",
+        "OpenCV",
+        "Next.js"
+      ]
+    },
+    "DetectFloodingUsingAnamoly": {
+      "goal": "This project implements a lightweight real-time network data analytics script to detect potential ping-flood (ICMP flood) attacks.",
+      "description": "The script processes network capture files in a streaming fashion, analyzing ICMP traffic to identify anomalous per-source packet rates. It leverages PyShark to read and filter packets, then computes real-time packet counts per second. Alerts are generated when a source IP exceeds a configurable ICMP packet rate threshold, indicating a potential ping-flood attack.",
+      "tech_stack": [
+        "Python"
+      ]
+    },
+    "GalexyBrain": {
+      "goal": "To showcase a developer's portfolio of innovative projects and technical skills.",
+      "description": "This GitHub profile serves as a central repository for various projects, including a 'Notebook' application leveraging the Gemini API for note-taking, a Python-based 'VotingApi', and a JavaScript 'InventoryManagement' system. It highlights proficiency in programming languages such as Python, R, and JavaScript, alongside interests in Machine Learning, Data Science, and API Development.",
+      "tech_stack": [
+        "Google Gemini API"
+      ]
+    },
+    "getNotes-n8n-Workflow": {
+      "goal": "To automate the generation of comprehensive learning packages, including structured scope maps and detailed notes, from a single chat topic.",
+      "description": "This n8n workflow implements a two-agent pipeline: 'ScopeMaster v1' utilizes LangChain, Wikipedia, and Google Gemini to define a topic's conceptual scope in a strict JSON format. Subsequently, a 'Notes Agent' iterates through each subtopic, generating in-depth notes and appending them to a single Google Docs file, complete with page breaks, triggered by a chat message.",
+      "tech_stack": [
+        "LangChain",
+        "Google Gemini API",
+        "n8n"
+      ]
+    },
+    "Hackeathon-Automation": {
+      "goal": "To provide an automation toolkit for hackathon organizers to streamline event operations and reduce manual effort.",
+      "description": "This project offers a collection of Python scripts designed to automate key hackathon tasks, including generating E-Tickets, creating contact CSVs, and managing participant and volunteer data. It incorporates pre-processing utilities for data normalization and a shell script for executing the entire workflow, enhancing operational efficiency for event organizers.",
+      "tech_stack": [
+        "Python",
+        "Shell"
+      ]
+    },
+    "HR-DocsHelper": {
+      "goal": "To develop an intelligent document Q&A platform enabling users to build and interact with knowledge bases derived from their own documents.",
+      "description": "This full-stack AI-powered application allows users to upload PDF, DOCX, and TXT files to create and manage multiple knowledge bases, facilitating conversational Q&A. It features a modern frontend built with Next.js, React, and Tailwind CSS, coupled with a Python Flask backend that leverages LangChain and Google Gemini for generating grounded answers with source citations and performing semantic searches. The entire system is containerized using Docker and Docker Compose for streamlined deployment.",
+      "tech_stack": [
+        "Python",
+        "CSS",
+        "Dockerfile",
+        "HTML",
+        "JavaScript",
+        "TypeScript",
+        "LangChain",
+        "Next.js",
+        "Google Gemini API",
+        "Docker",
+        "Flask",
+        "NumPy",
+        "React",
+        "Tailwind CSS"
+      ]
+    },
+    "InventoryManagement": {
+      "goal": "To provide a JavaScript-based solution for managing inventory.",
+      "description": "This project implements an inventory management system, primarily utilizing JavaScript for client-side operations related to customers, inventory, orders, products, and settings. It integrates a Python Flask API for backend functionality, suggesting a client-server architecture for managing inventory data.",
+      "tech_stack": [
+        "JavaScript",
+        "CSS",
+        "HTML",
+        "Python",
+        "Shell",
+        "Flask"
+      ]
+    },
+    "InventoryManagement-Software": {
+      "goal": "To develop a GUI software for inventory management using Java Swing and MySQL.",
+      "description": "This desktop application, built with Java Swing, enables users to manage inventory data, including item master records, stock-in/stock-out transactions, price updates, and user accounts, all persisted within a MySQL database. It supports creating database tables and users directly from the UI and generates printable stock and transaction reports.",
+      "tech_stack": [
+        "Java"
+      ]
+    },
+    "LegalAssistant": {
+      "goal": "The project aims to provide a full-stack legal-case assistant for clients to find lawyers, message them, and interact with an AI assistant for legal questions.",
+      "description": "The application features a Flask API with JWT authentication, role-based access control, and lawyer discovery via text search and geo-radius filtering. It includes client-to-lawyer messaging and an LLM chat endpoint powered by Gemini and LangChain ReAct, which retrieves answers grounded in pre-indexed case PDFs with citations using FAISS vector search. A Next.js frontend consumes this API, handling user interface for authentication, discovery, messaging, and chat.",
+      "tech_stack": [
+        "TypeScript",
+        "Python",
+        "CSS",
+        "JavaScript",
+        "LangChain",
+        "Next.js",
+        "Google Gemini API",
+        "Flask",
+        "React",
+        "Tailwind CSS"
+      ]
+    },
+    "LovebleClone": {
+      "goal": "This project provides an n8n workflow that enables an AI agent to perform local filesystem operations based on chat prompts.",
+      "description": "The workflow utilizes a LangChain Agent powered by Google Gemini to interpret natural language commands and execute shell-based tools. These tools allow the agent to create/overwrite files, create/list directories, and read file contents. An optional step can scaffold a fresh Vite React application, demonstrating agentic project scaffolding capabilities.",
+      "tech_stack": [
+        "LangChain",
+        "Vite",
+        "Google Gemini API",
+        "n8n"
+      ]
+    },
+    "MagiskOnWSA": {
+      "goal": "The project aims to integrate Magisk root and Google Apps into the Windows Subsystem for Android (WSA).",
+      "description": "The GitHub description explicitly states its purpose: \"Integrate Magisk root and Google Apps (OpenGApps) into WSA (Windows Subsystem for Android)\". No further evidence is available in the README or scanned files to elaborate on the implementation details.",
+      "tech_stack": []
+    },
+    "Malicious-URL-DefenceFor-AdvAttacks-FGSM-PGD-": {
+      "goal": "This project provides research-focused code for malicious URL classification and robustness evaluation against gradient-based adversarial attacks like FGSM and PGD.",
+      "description": "The repository trains baseline machine learning and deep learning models for URL classification, then builds defensive feature datasets and trains defensive models, including a LightGBM-based approach. It performs adversarial robustness evaluation using FGSM and PGD attacks against these models, storing experiment outputs in organized directories. The project focuses on defensive security research and robustness testing.",
+      "tech_stack": [
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "scikit-learn"
+      ]
+    },
+    "Maven-Reop": {
+      "goal": "The project serves as a basic Maven repository demonstrating a simple Java application structure.",
+      "description": "The repository contains a minimal Java application with a pom.xml file, indicating a Maven project setup. It includes a basic App.java class and an AppTest.java class, suggesting a standard project structure with unit testing capabilities.",
+      "tech_stack": [
+        "Java",
+        "JUnit",
+        "Maven"
+      ]
+    },
+    "maven-simple-repo": {
+      "goal": "This project provides a minimal Maven repository structure, primarily for demonstrating Maven's build capabilities.",
+      "description": "The repository contains a pom.xml file at its root, along with nested pom.xml files in parent/ and parent/child/ directories, indicating a multi-module Maven project setup. This structure is designed to showcase how Maven manages dependencies and builds across different modules.",
+      "tech_stack": [
+        "JUnit",
+        "Maven"
+      ]
+    },
+    "MLP_Defence": {
+      "goal": "Evaluate the robustness of a three-class detector-aware Multi-Layer Perceptron (MLP) against surrogate-driven adversarial perturbations.",
+      "description": "This project implements and evaluates a residual MLP with a softmax head, designed to classify inputs into benign, malicious, or adversarial categories. It assesses the model's robustness under two distinct evaluation regimes, utilizing transfer attacks crafted in standardized feature space via linear logistic regression surrogates, employing FGSM/IFGSM/PGD methods. The system also integrates an optional external adversarial detector (LightGBM) to analyze its impact on overall robustness.",
+      "tech_stack": [
+        "Python",
+        "Shell",
+        "PyTorch",
+        "scikit-learn"
+      ]
+    },
+    "Notebook": {
+      "goal": "Develop an AI-powered web application to convert PDF documents into intelligent, structured notes using the Google Gemini API.",
+      "description": "The full-stack application processes multiple PDF files, leveraging the Google Gemini API for context-aware document analysis, semantic relationship mapping, and adaptive content prioritization to generate comprehensive notes. It features a hybrid vector-based caching system (MD5 + semantic hashing) to prevent reprocessing, a batch processing pipeline with error recovery, and a RESTful API built with Flask, delivering styled PDF output.",
+      "tech_stack": [
+        "TypeScript",
+        "Python",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Dockerfile",
+        "Google Gemini API",
+        "Docker",
+        "Flask",
+        "NumPy",
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "LangChain"
+      ]
+    },
+    "open-gemini-deep-research": {
+      "goal": "Provide an open-source research assistant capable of performing deep, multi-layered research on any topic using Google's Gemini AI.",
+      "description": "This research assistant conducts automated deep research with adjustable breadth and depth, generating follow-up questions for enhanced context and concurrently processing multiple research queries. It produces comprehensive final reports with citations and offers three distinct research modes (fast, balanced, comprehensive), each employing specific strategies for query generation, semantic similarity checking, and recursive deep diving to build a research tree.",
+      "tech_stack": [
+        "Python",
+        "Google Gemini API",
+        "Docker",
+        "Requests"
+      ]
+    },
+    "Plant-disease-detection": {
+      "goal": "Research and evaluate various machine learning models for plant disease detection.",
+      "description": "The project implements and compares multiple deep learning and traditional machine learning models, including CNNs, ResNet, ViT, Decision Trees, and SVMs, for plant disease detection. It evaluates model performance using both non-augmented and augmented datasets, computing a comprehensive suite of metrics (accuracy, precision, recall, F1, AUC, MCC, Cohen's Kappa) and generating detailed plots for training curves, confusion matrices, ROC, and PR curves to facilitate comparative analysis.",
+      "tech_stack": [
+        "Python",
+        "Shell",
+        "PyTorch",
+        "TensorFlow",
+        "scikit-learn",
+        "NumPy",
+        "pandas",
+        "Requests",
+        "OpenCV"
+      ]
+    },
+    "R-Programming-For-VTU": {
+      "goal": "Provide implementations for all 11 VTU R programming assignments.",
+      "description": "This repository serves as a collection of R programming solutions, specifically addressing the 11 required programs for the VTU curriculum. It offers practical code examples for educational purposes, demonstrating fundamental R programming concepts and applications.",
+      "tech_stack": [
+        "R"
+      ]
+    },
+    "Scholar-Nest": {
+      "goal": "Develop a modern web application designed to help students efficiently discover and manage scholarship opportunities.",
+      "description": "The web application enables students to search and filter scholarship opportunities based on criteria such as academic eligibility, categories, and deadlines, providing comprehensive detail pages for each scholarship. It features a smart, user-friendly interface built with React and Vite, supports dark mode, and is deployed using Vercel for continuous integration and delivery.",
+      "tech_stack": [
+        "TypeScript",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Vite",
+        "React",
+        "Tailwind CSS"
+      ]
+    },
+    "ScholarShip_Agent": {
+      "goal": "Develop a Python agent to extract scholarship details through web scraping.",
+      "description": "This project implements a Python agent leveraging LangChain for structured output and integrates with Google Gemini API for generative AI capabilities. It utilizes Tavily-Python for web search, extraction, and crawling to gather comprehensive scholarship information.",
+      "tech_stack": [
+        "Python",
+        "LangChain",
+        "Google Gemini API",
+        "NumPy",
+        "Requests"
+      ]
+    },
+    "SentinalSite": {
+      "goal": "Develop a frontend application for the Sentinel hack 5.0 event.",
+      "description": "This project is a frontend application built with React and TypeScript, leveraging Vite for fast development and Tailwind CSS for styling. It includes various components for event information, registration, and scheduling, with evidence of TensorFlow integration in one page.",
+      "tech_stack": [
+        "TypeScript",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Vite",
+        "React",
+        "Tailwind CSS",
+        "TensorFlow"
+      ]
+    },
+    "simple-java-maven-app": {
+      "goal": "Provide a simple Java application as a tutorial example for building with Jenkins and Maven.",
+      "description": "This project is a basic Java application designed to output \"Hello world!\" and includes unit tests to verify functionality. It is structured to demonstrate a Jenkins CI/CD pipeline, with an example Jenkinsfile and shell scripts for build and delivery stages.",
+      "tech_stack": [
+        "Java",
+        "Shell",
+        "JUnit",
+        "Maven"
+      ]
+    },
+    "system-prompts-and-models-of-ai-tools": {
+      "goal": "Curate and share system prompts, tools, and AI model configurations from various AI development platforms.",
+      "description": "This repository serves as a comprehensive collection, offering over 8500 lines of insights into the structure and functionality of system prompts and AI models from tools like Cursor, Devin, Replit Agent, and VSCode Agent. It organizes these insights into distinct folders for easy access and analysis.",
+      "tech_stack": []
+    },
+    "URL-Detection": {
+      "goal": "Develop a comprehensive machine learning and deep learning framework for detecting malicious URLs.",
+      "description": "The framework implements a complete pipeline for malicious URL detection, encompassing feature extraction, model training with both traditional machine learning and deep learning approaches, and adversarial robustness testing. It integrates defense mechanisms to protect against adversarial attacks and provides comprehensive evaluation with detailed metrics.",
+      "tech_stack": [
+        "Python",
+        "Shell",
+        "PyTorch",
+        "scikit-learn",
+        "NumPy",
+        "pandas"
+      ]
+    },
+    "VotingApi": {
+      "goal": "Project goal not clearly stated in available evidence.",
+      "description": "Insufficient README/dependency evidence to generate a detailed description.",
+      "tech_stack": [
+        "Python",
+        "Flask"
+      ]
+    },
+    "WebScraping": {
+      "goal": "Develop an experimental command-line interface for recursive deep research, leveraging AI to explore topics, track progress, and generate comprehensive reports.",
+      "description": "This project operates as a command-line interface, utilizing the Google Gemini API and Google Search tool to recursively expand an initial query into follow-up questions. It tracks research progress, extracted learnings, and sources within a hierarchical `ResearchProgress` structure. The system generates a detailed JSON research tree and an optional Markdown report, with Pydantic models ensuring structured validation of AI-generated outputs.",
+      "tech_stack": [
+        "Python",
+        "Google Gemini API"
+      ]
+    }
+  }
+}
